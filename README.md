@@ -6,7 +6,7 @@ CV professionnel au format A4, conçu d'abord pour l'impression et l'export PDF.
 
 - `index.html` : contenu du CV
 - `css/style.css` : mise en page A4 et styles d'impression
-- `assets/photo.jpg` : photo personnelle à ajouter
+- CV sans photo : aucune image personnelle n’est nécessaire.
 
 ## Palette
 
